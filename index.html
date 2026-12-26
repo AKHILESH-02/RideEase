@@ -1,76 +1,72 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RideEase</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RideEase</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js?v=4" defer></script>
 </head>
 <body>
-  <header>
-    <a class="logo" href="#">Ride<span>Ease</span></a>
-    <nav>
-      <a href="#bikes">Bikes</a>
-      <a href="#prices">Prices</a>
-      <a href="#booking">Book</a>
-      <a href="#about">About</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <p>BIKE RENTAL</p>
-      <h1>Ride your way.</h1>
-      <p>Pick a bike, choose your days and explore.</p>
-      <a class="btn" href="#bikes">Explore bikes</a>
-    </section>
-
-    <section id="bikes">
-      <h2>Our bikes</h2>
-      <div class="cards" id="cards"></div>
-    </section>
-
-    <section id="prices">
-      <h2>Daily prices</h2>
-      <table>
-        <thead>
-          <tr><th>Bike</th><th>Per day</th></tr>
-        </thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </section>
-
-    <section id="booking">
-      <h2>Booking calculator</h2>
-      <form id="form">
-        <label>Full name
-          <input required placeholder="Your name" id="name">
-        </label>
-        <label>Bike
-          <select id="bike" required></select>
-        </label>
-        <label>Start date
-          <input id="date" type="date" required>
-        </label>
-        <label>Number of days
-          <input id="days" type="number" min="1" max="30" value="1" required>
-        </label>
-        <p id="total" aria-live="polite"></p>
-        <button class="btn" type="submit">Show booking summary</button>
-      </form>
-      <p id="summary" role="status" style="white-space: pre-line"></p>
-      <small>Demo only: no booking is saved or confirmed.</small>
-    </section>
-
-    <section id="about">
-      <h2>About RideEase</h2>
-      <p>Single-shop bike rentals with simple daily pricing.</p>
-    </section>
-  </main>
-
-  <footer>
-    RideEase · Bike rentals · <a href="credits.html">Photo credits</a>
-  </footer>
+    <header>
+        <a class="logo" href="#">Ride<span>Ease</span></a>
+        <nav>
+            <a href="#bikes">Bikes</a>
+            <a href="#prices">Prices</a>
+            <a href="#booking">Book</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <p>BIKE RENTAL</p>
+            <h1>Ride your way.</h1>
+            <p>Pick a bike, choose your days and explore.</p>
+            <a class="btn" href="#bikes">Explore bikes</a>
+        </section>
+        <section id="bikes">
+            <h2>Our bikes</h2>
+            <div class="cards" id="cards"></div>
+        </section>
+        <section id="prices">
+            <h2>Daily prices</h2>
+            <table>
+                <thead>
+                    <tr><th>Bike</th><th>Per day</th></tr>
+                </thead>
+                <tbody id="rows"></tbody>
+            </table>
+        </section>
+        <section id="booking">
+            <h2>Booking calculator</h2>
+            <form id="form">
+                <label>Full name
+                    <input required placeholder="Your name" id="name">
+                </label>
+                <label>Bike
+                    <select id="bike" required></select>
+                </label>
+                <label>Start date
+                    <input id="date" type="date" required>
+                </label>
+                <label>Number of days
+                    <input id="days" type="number" min="1" max="30" value="1" required>
+                </label>
+                <p id="total" aria-live="polite"></p>
+                <button class="btn">Show booking summary</button>
+            </form>
+            <p id="summary" role="status"></p>
+            <small>Demo only: no booking is saved or confirmed.</small>
+        </section>
+        <section id="about">
+            <h2>About RideEase</h2>
+            <p>Single-shop bike rentals with simple daily pricing.</p>
+        </section>
+    </main>
+    <footer>
+        RideEase · Bike rentals · <a href="./credits.html">Photo credits</a>
+    </footer>
 </body>
 </html>
+
