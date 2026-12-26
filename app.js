@@ -1,5 +1,5 @@
 const bikes=[{name:'Classic 350',price:1200,color:'#a65435'},{name:'Duke 200',price:1000,color:'#f47722'},{name:'MT15',price:800,color:'#3977c5'}];
-const photos=['2022Classic350.jpg','KTM_DUKE_200.jpg','Yamaha_MT15_5.jpg'];
+const photos=['bike0.svg','bike1.svg','bike2.svg'];
 const bike=document.querySelector('#bike'),days=document.querySelector('#days'),date=document.querySelector('#date');
 const now=new Date();const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');date.min=today;date.value=today;
 bikes.forEach((b,i)=>{document.querySelector('#cards').insertAdjacentHTML('beforeend',`<article class="card"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${photos[i]}?width=800" alt="Photo of ${b.name}" loading="lazy"><div><h3>${b.name}</h3><p class="price">₹${b.price} / day</p><button class="btn" data-bike="${i}">Select bike</button></div></article>`);document.querySelector('#rows').insertAdjacentHTML('beforeend',`<tr><td>${b.name}</td><td>₹${b.price}</td></tr>`);bike.add(new Option(b.name,i));});
