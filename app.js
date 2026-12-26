@@ -1,7 +1,7 @@
 const bikes = [
-    { name: "Classic 350", price: 1200, image: "./images/IMg1.jpg" },
-    { name: "Duke 200", price: 1000, image: "./images/img2.jpg" },
-    { name: "MT15", price: 800, image: "./images/img3.jpg" }
+    { name: "Classic 350", price: 1200, image: "./IMg1.jpg" },
+    { name: "Duke 200", price: 1000, image: "./img2.jpg" },
+    { name: "MT15", price: 800, image: "./img3.jpg" }
 ];
 
 const bike = document.querySelector("#bike");
