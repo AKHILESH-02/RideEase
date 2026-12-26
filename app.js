@@ -24,7 +24,7 @@ date.value = today;
 bikes.forEach((b, i) => {
   document.querySelector('#cards').insertAdjacentHTML('beforeend', `
     <article class="card">
-      <img src="${b.image}" alt="${b.name}" loading="lazy">
+      <img src="${b.image}" alt="${b.name}">
       <div>
         <h3>${b.name}</h3>
         <p class="price">₹${b.price} / day</p>
@@ -70,14 +70,11 @@ form.addEventListener('input', () => {
 
 form.addEventListener('submit', e => {
   e.preventDefault();
-  const n = Number(days.value);
-  if (!Number.isInteger(n) || n < 1 || n > 30) {
-    update();
-    return;
-  }
+  update();
   summary.textContent =
     `Booking summary\n${document.querySelector('#name').value} · ${bikes[Number(bike.value)].name}\n` +
-    `Start: ${date.value} · ${n} day(s)\n${total.textContent}\nDemo only — not confirmed.`;
+    `Start: ${date.value} · ${days.value} day(s)\n` +
+    `${total.textContent}\nDemo only — not confirmed.`;
 });
 
 update();
